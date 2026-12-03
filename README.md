@@ -14,7 +14,7 @@ Create expressive gestures, animate joints, build movement sequences, and record
 
 ## How It Connects
 
-**[Bandit Robotics](https://github.com/banditteam/bandit-robotics)** provides the robot's physical simulation, controllers, and motion policies.
+**[Bandit Robotics](https://github.com/banditteam/bandit-robotics)** provides the robot's URDF models, physical simulation, controllers, and motion policies.
 
 **Bandit Motion Studio** provides the community-facing environment for creating, recording, and contributing new behaviors.
 
